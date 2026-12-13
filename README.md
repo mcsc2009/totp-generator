@@ -2,12 +2,11 @@
 
 一个纯前端、本地运行的 TOTP（基于时间的一次性密码）验证码生成器。所有计算都在浏览器本地完成，**不联网、不上传任何数据**，并支持主密码加密存储。
 
-## 🔐 关于演示网站
+## 🌐 在线访问
 
-本项目在开发过程中，使用 [newikidot](https://newikidot.traesite.cn) 作为真实的 TOTP 双因素登录平台完成了端到端实测：导入网站下发的 otpauth 密钥后，本工具生成的 6 位动态码可成功登录该网站。
+**构建好的页面：[https://mcsc2009.github.io/totp-generator/](https://mcsc2009.github.io/totp-generator/)**
 
-- 演示站点：**[https://newikidot.traesite.cn](https://newikidot.traesite.cn)**
-- 源码仓库：[github.com/mcsc2009/newikidot](https://github.com/mcsc2009/newikidot)
+由 GitHub Pages 托管，打开即用；也可以下载 `index.html` 到本地双击运行。
 
 ## ✨ 功能特性
 
@@ -23,10 +22,16 @@
 
 ## 🚀 使用方法
 
-1. 下载本仓库的 `index.html`（或直接打开 [Raw 文件](https://raw.githubusercontent.com/mcsc2009/totp-generator/main/index.html)）
-2. 双击 `index.html` 用浏览器打开即可使用，无需服务器
-3. 首次使用设置主密码，之后添加账户或从 otpauth 链接导入
-4. 验证码每 30 秒自动刷新，点击「复制」即可填入目标网站
+1. 直接访问 **[https://mcsc2009.github.io/totp-generator/](https://mcsc2009.github.io/totp-generator/)**，或下载 `index.html` 到本地双击打开
+2. 首次使用设置主密码，之后添加账户或从 otpauth 链接导入
+3. 验证码每 30 秒自动刷新，点击「复制」即可填入目标网站
+4. 为账户配置网站网址后，可点「打开网站」一键跳转到对应登录页
+
+## ✅ 实测验证
+
+本项目已使用 [newikidot](https://newikidot.traesite.cn)（一个支持 TOTP 双因素登录的 Wiki 站点）完成端到端验证：把网站下发的 otpauth 密钥导入本工具后，生成的 6 位动态码可成功登录该网站，「一键跳转网站」按钮也能正确打开对应登录页。
+
+- 实测站点：https://newikidot.traesite.cn
 
 ## 🔧 技术说明
 
